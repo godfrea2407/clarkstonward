@@ -1,106 +1,86 @@
 # ─────────────────────────────────────────────────────────────────────────────────
 # Clarkston Ward – Weekly Sacrament Program Data
-# Preview 2026-11-23 — Sunday 2026-11-29 from Master List (Last Updated 11/23/2026)
-# Fast Sunday (moved from Dec 6 for stake conference): testimonies only, no intermediate hymn
-# Bishop Mike Wilson presides; Bro. Brock Seibold, Bishopric 1st Counselor conducts + Ward/Stake Business
-# Hymns 94 / 196 / 156 from Master List; chorister Bro. Jay Wilson; pianist Sis. Laura Zundel
-# Prayers By Invitation (sheet TBD)
-# Cleaning Team 13 Harrison Saturday December 12, 2026 (Clarkston-only; next after Nov 29)
-# Dropped: none expired (nothing dated before Nov 29)
-# Kept: Ward Temple Night; FSY 2027; Find a Better Job (thru Nov 29); Giving Machine (thru Dec 6);
-#   Stake Choir (thru Nov 29); Stake Conf youth session Dec 6; Ward Christmas Brunch Dec 12 (thru Dec 6);
-#   Stake youth activity Jan 2; Temple/FH banner last
+# Preview 2026-12-05 — Sunday 2026-12-13 from Master List (Last Updated 12/05/2026)
+# Bishop Mike Wilson presides; Bro. Tim Morley, Bishopric 2nd Counselor conducts + Ward/Stake Business
+# Speakers Bro. Oliver Lee, Sis. Elise Johnson; sacrament hymn 195; opening/intermediate/closing TBA
+# Chorister Sis. Laura Allen; pianist Sis. Laura Zundel
+# Prayers TBA (sheet TBD)
+# Cleaning Team 14 Seibold B&B Saturday December 19, 2026 (Clarkston-only; next after Dec 13)
+# Dropped (event before Dec 13): Find a Better Job; Giving Machine; Stake Choir;
+#   Youth Session of Stake Conference (Dec 6); Gifts of the Season Christmas Brunch (Dec 12)
+# Added (Adam approved Dec 5): Giving Tree (deadline Dec 13); YM/YW Slick City (Dec 15)
+# Kept: Ward Temple Night; Stake youth activity Jan 2; FSY 2027; Temple/FH banner last
 # ─────────────────────────────────────────────────────────────────────────────────
 
-date: "Sunday, November 29, 2026"
+date: "Sunday, December 13, 2026"
 time: "9:00 AM – 10:00 AM"
 
 officers:
   presiding:  "Bishop Mike Wilson"
-  conducting: "Bro. Brock Seibold, Bishopric 1st Counselor"
-  chorister:  "Bro. Jay Wilson"
+  conducting: "Bro. Tim Morley, Bishopric 2nd Counselor"
+  chorister:  "Sis. Laura Allen"
   pianist:    "Sis. Laura Zundel"
 
 program:
   - role:   "Opening Hymn"
-    hymn_number: 94
-    hymn_title:  "Come, Ye Thankful People"
+    person: "TBA"
 
   - role:   "Invocation"
-    person: "By Invitation"
+    person: "TBA"
 
   - role:   "Ward or Stake Business"
-    person: "Bro. Brock Seibold, Bishopric 1st Counselor"
+    person: "Bro. Tim Morley, Bishopric 2nd Counselor"
 
   - role:   "Sacrament Hymn"
-    hymn_number: 196
-    hymn_title:  "Jesus, Once of Humble Birth"
+    hymn_number: 195
+    hymn_title:  "How Great the Wisdom and the Love"
 
   - role:   "Administration of the Sacrament"
     person: ""
 
-  - role:   "Testimonies"
-    person: ""
+  - role:   "Speaker"
+    person: "Bro. Oliver Lee"
+
+  - role:   "Intermediate Hymn"
+    person: "TBA"
+
+  - role:   "Speaker"
+    person: "Sis. Elise Johnson"
 
   - role:   "Closing Hymn"
-    hymn_number: 156
-    hymn_title:  "Sing We Now at Parting"
+    person: "TBA"
 
   - role:   "Benediction"
-    person: "By Invitation"
+    person: "TBA"
 
 building_cleaning:
-  date:   "Saturday, December 12, 2026"
-  leader: "Harrison J&R & A"
+  date:   "Saturday, December 19, 2026"
+  leader: "Seibold B&B"
   families:
-    - "Godfrey"
-    - "Bell Z & C"
-    - "Zundel"
-    - "Warren"
-    - "Mickle"
-    - "Bean"
-    - "Crisp"
+    - "Seibold T&K"
+    - "Abell"
+    - "Wilson"
+    - "Jenkins"
+    - "Castro"
+    - "Barrett B"
 
 text_announcements:
+  - title: "Giving Tree — Gifts Still Needed"
+    body: "Gifts are still available. Pick a gift from the list Bishop Wilson sent, or take an ornament from the tree, then email or text him at jmikewilson@gmail.com with the tag number so it can be marked off. Buy the gift, attach the tag (or a note with the tag number), and bring it to the Bishop's Office by Sunday, December 13. Grocery or gas gift cards also help, especially for Family D. Any amount makes a difference. Questions: jmikewilson@gmail.com."
+
+  - title: "YM/YW Slick City"
+    body: "Tuesday, December 15, 6:30–8:00 p.m. at Slick City in Troy. Meet at the church at 5:40 p.m. and depart at 5:50 p.m. Parents should pick up youth at the church around 8:30 p.m. All youth and adults attending must have a completed waiver on file, whether or not they go on the slides. The parent waiver is due Monday, December 14 at https://roller.app/s/fr5tw9vjh"
+    link: "https://roller.app/s/fr5tw9vjh"
+
   - title: "Ward Temple Night"
     body: "Ward Temple Night has been rescheduled to the third Friday of each month (instead of the third Thursday). Come serve together in the house of the Lord."
+
+  - title: "Stake Youth End of Year Activity"
+    body: "Saturday, January 2, 2027, 6–9 p.m. All current youth and those turning 12 in 2027 are invited. Held at the Elite Sportsplex, 2220 Mall Dr. E, Waterford Township."
 
   - title: "FSY 2027 Registration Now Open"
     body: "Registration for 2027 For the Strength of Youth (FSY) conferences opened Tuesday, October 20 at 8:00 AM at fsy.churchofjesuschrist.org. It's for youth who turn 14–18 during 2027. Our stake's sessions are June 21–26 and June 28–July 3 at Heidelberg University (Tiffin, OH), and July 26–31 at Saginaw Valley State University (Saginaw, MI). Families arrange their own transportation. Register early to get your preferred session."
     link: "https://fsy.churchofjesuschrist.org"
-
-  - title: "Find a Better Job — Self-Reliance Class"
-    body: "Weekly Zoom class beginning Sunday, September 27, 2026, through November 29, 6:30 p.m. Learn to identify opportunities, network, present yourself professionally, and prepare for interviews. To join, email Sister Susan Locke at sisterslocke@churchofjesuschrist.org with name, email, and ward. Course manual required from the Church store: https://store.churchofjesuschrist.org/find-a-better-job/5638682636.p"
-
-  # Light the World Giving Machine (Maureen Corless, approved Oct 20, 2026).
-  # Expires after Dec 6, 2026 -- drop title + flyer from the Dec 13 program.
-  # Julie Tatoris November newsletter; Adam approved Nov 7, 2026.
-  - title: "Light the World Giving Machine – Campus Martius, Detroit"
-    body: "Visit Detroit's Giving Machine at Campus Martius, November 14 – December 6. 100% of donations go to the charity of your choice. The QR codes on the flyer link to the Giving Machine's Facebook and Instagram (givingmachine_detroit)."
-
-  - image: "images/giving-machine-campus-martius-2026.png"
-    alt: "Light the World — Visit Detroit's Giving Machine, Campus Martius, Nov. 14 – Dec. 6. 100% of donations to charity of choice. QR codes for Facebook and Instagram (givingmachine_detroit)."
-
-  # Stake Choir for Dec 6 stake conference (Justin Wong LCR relaying Brett Rowberry; Adam approved Nov 9 2026 via Dispatch).
-  # Keep through the Nov 29 program; drop for Dec 6.
-  - title: "Stake Choir Volunteers – Stake Conference"
-    body: "Singers of all ages (Primary and up) are needed for the December 6 stake conference general session musical number, \"Tuya Es La Gloria,\" sung in English and Spanish. Practices are Sundays, November 15, 22, and 29, 4–5 p.m., at the Farmington Hills chapel. Stake Music Coordinator: Brother Brett Rowberry (message relayed by Justin Wong)."
-    link: "https://www.youtube.com/watch?v=1Xa_rtbCGow"
-
-  - title: "Youth Session of Stake Conference"
-    body: "Sunday, December 6, 2026, at 8:30 a.m. All youth are invited. The focus will be on Patriarchal Blessings."
-
-
-  # Ward Christmas Brunch — Gifts of the Season (Leelannee email; Adam approved Nov 22, 2026 via Dispatch).
-  # Keep on Nov 29 and Dec 6 programs; drop starting Dec 13 (event is Saturday, December 12).
-  - title: "Gifts of the Season — Ward Christmas Brunch & Family Craft"
-    body: "Saturday, December 12, 2026, 10:00 AM–noon at the Clarkston Ward Building. Come cozy in pajamas or favorite Christmas attire for brunch, hot chocolate, music, and the first gifts of the season. All welcome."
-
-  - image: "images/gifts-of-the-season-brunch.jpg"
-    alt: "Gifts of the Season — Ward Christmas Brunch & Family Craft, Saturday, December 12, 10:00 AM–noon, Clarkston Ward Building. Come in pajamas or Christmas attire. All welcome."
-
-  - title: "Stake Youth End of Year Activity"
-    body: "Saturday, January 2, 2027, 6–9 p.m. All current youth and those turning 12 in 2027 are invited. Held at the Elite Sportsplex, 2220 Mall Dr. E, Waterford Township."
 
   - banner: "Ward Temple and Family History Plan"
     body: |
