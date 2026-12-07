@@ -1,8 +1,8 @@
 # ─────────────────────────────────────────────────────────────────────────────────
 # Clarkston Ward – Weekly Sacrament Program Data
-# Preview 2026-12-05 — Sunday 2026-12-13 from Master List (Last Updated 12/05/2026)
+# Preview 2026-12-07 — Sunday 2026-12-13 from Master List (Last Updated 12/07/2026)
 # Bishop Mike Wilson presides; Bro. Tim Morley, Bishopric 2nd Counselor conducts + Ward/Stake Business
-# Speakers Bro. Oliver Lee, Sis. Elise Johnson; sacrament hymn 195; opening/intermediate/closing TBA
+# Speakers Bro. Lincoln Christensen, Bro. Oliver Lee, Sis. Elise Johnson; hymns 212/195/214/210
 # Chorister Sis. Laura Allen; pianist Sis. Laura Zundel
 # Prayers TBA (sheet TBD)
 # Cleaning Team 14 Seibold B&B Saturday December 19, 2026 (Clarkston-only; next after Dec 13)
@@ -23,7 +23,8 @@ officers:
 
 program:
   - role:   "Opening Hymn"
-    person: "TBA"
+    hymn_number: 212
+    hymn_title:  "Far, Far Away on Judea's Plains"
 
   - role:   "Invocation"
     person: "TBA"
@@ -39,16 +40,21 @@ program:
     person: ""
 
   - role:   "Speaker"
+    person: "Bro. Lincoln Christensen"
+
+  - role:   "Speaker"
     person: "Bro. Oliver Lee"
 
   - role:   "Intermediate Hymn"
-    person: "TBA"
+    hymn_number: 214
+    hymn_title:  "I Heard the Bells on Christmas Day"
 
   - role:   "Speaker"
     person: "Sis. Elise Johnson"
 
   - role:   "Closing Hymn"
-    person: "TBA"
+    hymn_number: 210
+    hymn_title:  "With Wondering Awe"
 
   - role:   "Benediction"
     person: "TBA"
