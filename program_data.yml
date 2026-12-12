@@ -9,6 +9,7 @@
 # Dropped (event before Dec 13): Find a Better Job; Giving Machine; Stake Choir;
 #   Youth Session of Stake Conference (Dec 6); Gifts of the Season Christmas Brunch (Dec 12)
 # Added (Adam approved Dec 5): Giving Tree (deadline Dec 13); YM/YW Slick City (Dec 15)
+# Added (Adam approved Dec 11): Christmas Sacrament Program Dec 20 (combined w/ White Lake + Pontiac; 1 hour)
 # Kept: Ward Temple Night; Stake youth activity Jan 2; FSY 2027; Temple/FH banner last
 # ─────────────────────────────────────────────────────────────────────────────────
 
@@ -77,6 +78,9 @@ text_announcements:
   - title: "YM/YW Slick City"
     body: "Tuesday, December 15, 6:30–8:00 p.m. at Slick City in Troy. Meet at the church at 5:40 p.m. and depart at 5:50 p.m. Parents should pick up youth at the church around 8:30 p.m. All youth and adults attending must have a completed waiver on file, whether or not they go on the slides. The parent waiver is due Monday, December 14 at roller.app/s/fr5tw9vjh"
     link: "https://roller.app/s/fr5tw9vjh"
+
+  - title: "Christmas Sacrament Program — Sunday, December 20"
+    body: "Join us for a combined Christmas program with White Lake Ward and the Pontiac Branch. Church will be one hour only (sacrament meeting)."
 
   - title: "Ward Temple Night"
     body: "Ward Temple Night has been rescheduled to the third Friday of each month (instead of the third Thursday). Come serve together in the house of the Lord."
