@@ -15,10 +15,10 @@ date: "Sunday, December 20, 2026"
 time: "10:00 AM – 11:00 AM"
 
 officers:
-  presiding:  "Bishop Mike Wilson"
-  conducting: "Bro. Tim Morley, Bishopric 2nd Counselor"
-  chorister:  "Sis. Laura Allen"
-  pianist:    "Sis. Laura Zundel"
+  presiding:  "President Ron Zimmerman"
+  conducting: "Bishop Mike Wilson"
+  chorister:  "Bro. Jim McCampbell"
+  pianist:    "Sis. Laura Zundel ~ Trish Andrew, Suzanne High"
 
 program:
   - role:   "Opening Hymn"
@@ -26,10 +26,10 @@ program:
     hymn_title:  "Go Tell It on the Mountain"
 
   - role:   "Invocation"
-    person: "TBA"
+    person: "Bro. Spencer Pabst"
 
   - role:   "Ward or Stake Business"
-    person: "Bro. Tim Morley, Bishopric 2nd Counselor"
+    person: "Bishop Mike Wilson"
 
   - role:   "Sacrament Hymn"
     hymn_number: 190
@@ -43,11 +43,12 @@ program:
     link:   "https://drive.google.com/file/d/1-w5mPxzw4sfJQ0JsWe3SxWa2cGfTQ2jI/view?usp=drivesdk"
 
   - role:   "Closing Hymn"
-    hymn_number: 203
-    hymn_title:  "Angels We Have Heard on High"
+    hymn_number: 208
+    hymn_title:  "O Little Town of Bethlehem"
+    note:   "1st verse"
 
   - role:   "Benediction"
-    person: "TBA"
+    person: "Sis. Serena Rosenhan"
 
 building_cleaning:
   date:   "Saturday, January 2, 2027"
@@ -65,6 +66,16 @@ building_cleaning:
 text_announcements:
   - title: "Christmas Sacrament Program — Sunday, December 20, 10:00 AM (Sacrament Only)"
     body: "Join us at 10:00 a.m. for a combined Christmas program with White Lake Ward and the Pontiac Branch at the Clarkston Building. Sacrament Only — no second hour that day."
+
+  - title: "Farmington Hills Stake Fireside with Brent Roberts — Sunday, December 27, 2026, 7:00 PM"
+    body: "Farmington Hills Stake Center, 33900 W 13 Mile Rd, Farmington Hills, MI 48331. Brent Roberts is the Church's Managing Director of Special Projects, overseeing the construction and renovation of temples. All members and friends are invited."
+
+  - image: "images/stake-fireside-brent-roberts-dec27.png"
+    alt: "Farmington Hills Stake Fireside featuring Brent Roberts, Managing Director of Special Projects, December 27th at 7:00 PM, Farmington Hills Stake Center, 33900 W 13 Mile Rd, Farmington Hills, MI 48331. All are welcome!"
+
+  - title: "Farmington Hills Home Storage Center — 50% Off Sale & In-Person Closure (Through Tuesday, December 29, 2026)"
+    body: "The Farmington Hills Home Storage Center, 37634 Enterprise Court, Farmington Hills, MI 48331, is offering 50% off remaining on-site inventory (black, pinto, and white beans, Spaghetti Bites, and Hard Red Wheat) while supplies last. In-person purchases close after Tuesday, December 29, 2026. Hours: Tuesday, December 22 (9 AM–1 PM & 6–8 PM); Saturday, December 26 (10 AM–1 PM); Tuesday, December 29 (9 AM–1 PM & 6–8 PM, last day); or by appointment with Elder Peterson (248-234-1060 / WEL-HSC-FarmHills@DeseretFarmsllc.org). Online orders will continue afterward ($3 shipping) at store.churchofjesuschrist.org/new-category/food-storage/food-storage/5637169327.c"
+    link: "https://store.churchofjesuschrist.org/new-category/food-storage/food-storage/5637169327.c"
 
   - title: "Ward Temple Night"
     body: "Ward Temple Night has been rescheduled to the third Friday of each month (instead of the third Thursday). Come serve together in the house of the Lord."

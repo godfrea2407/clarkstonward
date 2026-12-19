@@ -393,7 +393,7 @@ def build(data: dict) -> str:
         <div class="off-item"><span class="off-label">Presiding:</span><span class="off-name">{presiding}</span></div>
         <div class="off-item"><span class="off-label">Chorister:</span><span class="off-name">{chorister}</span></div>
         <div class="off-item"><span class="off-label">Conducting:</span><span class="off-name">{conducting}</span></div>
-        <div class="off-item"><span class="off-label">Pianist:</span><span class="off-name">{pianist}</span></div>
+        <div class="off-item"><span class="off-label">Organist / Pianist:</span><span class="off-name">{pianist}</span></div>
       </div>
     </div>
   </div>
