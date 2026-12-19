@@ -40,6 +40,7 @@ program:
 
   - role:   "Christmas Program"
     note:   "Combined with White Lake Ward and Pontiac Branch"
+    link:   "https://drive.google.com/file/d/1-w5mPxzw4sfJQ0JsWe3SxWa2cGfTQ2jI/view?usp=drivesdk"
 
   - role:   "Closing Hymn"
     hymn_number: 203

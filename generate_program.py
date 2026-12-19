@@ -48,6 +48,10 @@ TESTIMONIES_ROLES = {"Testimonies"}
 def render_program_row(item: dict) -> str:
     role = item.get("role", "")
     role_esc = esc(role)
+    # Optional link on a program row: wraps the role text in a clickable anchor
+    link = str(item.get("link", "") or "").strip()
+    if link:
+        role_esc = f'<a class="hymn-link" href="{esc(link)}" target="_blank">{role_esc}</a>'
     note = str(item.get("note", "") or "").strip()
     if note:
         role_esc += f'<div class="row-note">{esc(note)}</div>'
