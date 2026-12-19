@@ -28,7 +28,7 @@ program:
   - role:   "Invocation"
     person: "Bro. Spencer Pabst"
 
-  - role:   "Ward or Stake Business"
+  - role:   "Welcome"
     person: "Bishop Mike Wilson"
 
   - role:   "Sacrament Hymn"
@@ -41,6 +41,48 @@ program:
   - role:   "Christmas Program"
     note:   "Combined with White Lake Ward and Pontiac Branch"
     link:   "https://drive.google.com/file/d/1-w5mPxzw4sfJQ0JsWe3SxWa2cGfTQ2jI/view?usp=drivesdk"
+
+  - role:   "Hymn"
+    hymn_number: 1202
+    hymn_title:  "He Is Born, the Divine Christ Child"
+    note:   "Congregation"
+
+  - role:   "Musical Number"
+    person: "O Come Emmanuel — Josh & Lori Engle"
+
+  - role:   "Speaker"
+    person: "Alana Asbury-Morley"
+
+  - role:   "Musical Number"
+    person: "When We Seek Him — Combined Primaries"
+
+  - role:   "Musical Number"
+    person: "Star of Wonder — Xavier Abell & Laura Zundel"
+
+  - role:   "Speaker"
+    person: "Bishop Belliston"
+
+  - role:   "Hymn"
+    hymn_number: 204
+    hymn_title:  "Silent Night"
+    note:   "Congregation"
+
+  - role:   "Musical Number"
+    person: "What Child is This — Combined Ward Choirs"
+
+  - role:   "Speaker"
+    person: "Stephen Hall"
+
+  - role:   "Hymn"
+    hymn_number: 206
+    hymn_title:  "Away in a Manger"
+    note:   "Congregation"
+
+  - role:   "Musical Number"
+    person: "O Holy Night — Sally Mikat"
+
+  - role:   "Speaker"
+    person: "Bishop Wilson"
 
   - role:   "Closing Hymn"
     hymn_number: 208
