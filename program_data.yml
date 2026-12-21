@@ -1,96 +1,61 @@
 # ─────────────────────────────────────────────────────────────────────────────────
 # Clarkston Ward – Weekly Sacrament Program Data
-# Preview 2026-12-14 — Sunday 2026-12-20 from Master List (Last Updated 12/14/2026)
-# Christmas Sacrament Program combined with White Lake Ward + Pontiac Branch (10:00 AM, sacrament only)
+# Preview 2026-12-21 — Sunday 2026-12-27 from Master List (Last Updated 12/21/2026)
 # Bishop Mike Wilson presides; Bro. Tim Morley, Bishopric 2nd Counselor conducts + Ward/Stake Business
-# Hymns 1208/190/203; Christmas Program replaces speakers; chorister Sis. Laura Allen; pianist Sis. Laura Zundel
+# Speakers Sis. LJ Benson, Sis. Kerry Seibold, Sis. Maureen Corless; Special Musical Number: Kristi Warren and Sisters
+# Hymns 207/193/211 (no intermediate hymn; special musical number); chorister Sis. Laura Allen; pianist Sis. Laura Zundel
 # Prayers TBA (sheet TBD)
-# Cleaning Team 2 Ruby Saturday January 2, 2027 (Clarkston-only; next after Dec 20; Team 14 Dec 19 is before)
-# Dropped (event before Dec 20): Giving Tree (Dec 13); YM/YW Slick City (Dec 15)
-# Kept: Christmas Sacrament Program Dec 20; Multi-Stake Youth Dance Jan 16; Stake Youth Fireside Jan 17;
-#   Ward Temple Night; Stake youth activity Jan 2; FSY 2027; Temple/FH banner last
+# Cleaning Team 2 Ruby Saturday January 2, 2027 (Clarkston-only; next after Dec 27; WL Team 1 Dec 26 is before and not Clarkston)
+# Dropped (event before Dec 27): Christmas Sacrament Program (Dec 20)
+# Kept: Stake Fireside Brent Roberts Dec 27 (+ flyer); Home Storage Center sale (thru Dec 29); Ward Temple Night;
+#   Stake youth activity Jan 2; Multi-Stake Youth Dance Jan 16; Stake Youth Fireside Jan 17; FSY 2027; Temple/FH banner last
 # ─────────────────────────────────────────────────────────────────────────────────
 
-date: "Sunday, December 20, 2026"
-time: "10:00 AM – 11:00 AM"
+date: "Sunday, December 27, 2026"
+time: "9:00 AM – 10:00 AM"
 
 officers:
-  presiding:  "President Ron Zimmerman"
-  conducting: "Bishop Mike Wilson"
-  chorister:  "Bro. Jim McCampbell"
-  pianist:    "Sis. Laura Zundel ~ Trish Andrew, Suzanne High"
+  presiding:  "Bishop Mike Wilson"
+  conducting: "Bro. Tim Morley, Bishopric 2nd Counselor"
+  chorister:  "Sis. Laura Allen"
+  pianist:    "Sis. Laura Zundel"
 
 program:
   - role:   "Opening Hymn"
-    hymn_number: 1208
-    hymn_title:  "Go Tell It on the Mountain"
+    hymn_number: 207
+    hymn_title:  "It Came Upon a Midnight Clear"
 
   - role:   "Invocation"
-    person: "Bro. Spencer Pabst"
+    person: "TBA"
 
-  - role:   "Welcome"
-    person: "Bishop Mike Wilson"
+  - role:   "Ward or Stake Business"
+    person: "Bro. Tim Morley, Bishopric 2nd Counselor"
 
   - role:   "Sacrament Hymn"
-    hymn_number: 190
-    hymn_title:  "In Memory of the Crucified"
+    hymn_number: 193
+    hymn_title:  "I Stand All Amazed"
 
   - role:   "Administration of the Sacrament"
     person: ""
 
-  - role:   "Christmas Program"
-    note:   "Combined with White Lake Ward and Pontiac Branch"
-    link:   "https://drive.google.com/file/d/1-w5mPxzw4sfJQ0JsWe3SxWa2cGfTQ2jI/view?usp=drivesdk"
-
-  - role:   "Hymn"
-    hymn_number: 1202
-    hymn_title:  "He Is Born, the Divine Christ Child"
-    note:   "Congregation"
-
-  - role:   "Musical Number"
-    person: "O Come Emmanuel — Josh & Lori Engle"
+  - role:   "Speaker"
+    person: "Sis. LJ Benson"
 
   - role:   "Speaker"
-    person: "Alana Asbury-Morley"
+    person: "Sis. Kerry Seibold"
 
-  - role:   "Musical Number"
-    person: "When We Seek Him — Combined Primaries"
-
-  - role:   "Musical Number"
-    person: "Star of Wonder — Xavier Abell & Laura Zundel"
+  - role:   "Special Musical Number"
+    person: "Kristi Warren and Sisters — The First Noel"
 
   - role:   "Speaker"
-    person: "Bishop Belliston"
-
-  - role:   "Hymn"
-    hymn_number: 204
-    hymn_title:  "Silent Night"
-    note:   "Congregation"
-
-  - role:   "Musical Number"
-    person: "What Child is This — Combined Ward Choirs"
-
-  - role:   "Speaker"
-    person: "Stephen Hall"
-
-  - role:   "Hymn"
-    hymn_number: 206
-    hymn_title:  "Away in a Manger"
-    note:   "Congregation"
-
-  - role:   "Musical Number"
-    person: "O Holy Night — Sally Mikat"
-
-  - role:   "Speaker"
-    person: "Bishop Wilson"
+    person: "Sis. Maureen Corless"
 
   - role:   "Closing Hymn"
-    hymn_number: 208
-    hymn_title:  "O Little Town of Bethlehem"
-    note:   "1st verse"
+    hymn_number: 211
+    hymn_title:  "While Shepherds Watched Their Flocks by Night"
 
   - role:   "Benediction"
-    person: "Sis. Serena Rosenhan"
+    person: "TBA"
 
 building_cleaning:
   date:   "Saturday, January 2, 2027"
@@ -106,9 +71,6 @@ building_cleaning:
     - "Bartkowiak"
 
 text_announcements:
-  - title: "Christmas Sacrament Program — Sunday, December 20, 10:00 AM (Sacrament Only)"
-    body: "Join us at 10:00 a.m. for a combined Christmas program with White Lake Ward and the Pontiac Branch at the Clarkston Building. Sacrament Only — no second hour that day."
-
   - title: "Farmington Hills Stake Fireside with Brent Roberts — Sunday, December 27, 2026, 7:00 PM"
     body: "Farmington Hills Stake Center, 33900 W 13 Mile Rd, Farmington Hills, MI 48331. Brent Roberts is the Church's Managing Director of Special Projects, overseeing the construction and renovation of temples. All members and friends are invited."
 
