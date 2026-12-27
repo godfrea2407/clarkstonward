@@ -17,7 +17,7 @@ time: "9:00 AM – 10:00 AM"
 officers:
   presiding:  "Bishop Mike Wilson"
   conducting: "Bro. Tim Morley, Bishopric 2nd Counselor"
-  chorister:  "Sis. Laura Allen"
+  chorister:  "TBA"
   pianist:    "Sis. Laura Zundel"
 
 program:
@@ -26,7 +26,7 @@ program:
     hymn_title:  "It Came Upon a Midnight Clear"
 
   - role:   "Invocation"
-    person: "TBA"
+    person: "By Invitation"
 
   - role:   "Ward or Stake Business"
     person: "Bro. Tim Morley, Bishopric 2nd Counselor"
@@ -44,8 +44,9 @@ program:
   - role:   "Speaker"
     person: "Sis. Kerry Seibold"
 
-  - role:   "Special Musical Number"
-    person: "Kristi Warren and Sisters — The First Noel"
+  - role:   "Intermediate Hymn"
+    hymn_number: 206
+    hymn_title:  "Away in a Manger"
 
   - role:   "Speaker"
     person: "Sis. Maureen Corless"
@@ -55,7 +56,7 @@ program:
     hymn_title:  "While Shepherds Watched Their Flocks by Night"
 
   - role:   "Benediction"
-    person: "TBA"
+    person: "By Invitation"
 
 building_cleaning:
   date:   "Saturday, January 2, 2027"
