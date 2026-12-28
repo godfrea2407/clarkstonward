@@ -1,95 +1,66 @@
 # ─────────────────────────────────────────────────────────────────────────────────
 # Clarkston Ward – Weekly Sacrament Program Data
-# Preview 2026-12-21 — Sunday 2026-12-27 from Master List (Last Updated 12/21/2026)
-# Bishop Mike Wilson presides; Bro. Tim Morley, Bishopric 2nd Counselor conducts + Ward/Stake Business
-# Speakers Sis. LJ Benson, Sis. Kerry Seibold, Sis. Maureen Corless; Special Musical Number: Kristi Warren and Sisters
-# Hymns 207/193/211 (no intermediate hymn; special musical number); chorister Sis. Laura Allen; pianist Sis. Laura Zundel
-# Prayers TBA (sheet TBD)
-# Cleaning Team 2 Ruby Saturday January 2, 2027 (Clarkston-only; next after Dec 27; WL Team 1 Dec 26 is before and not Clarkston)
-# Dropped (event before Dec 27): Christmas Sacrament Program (Dec 20)
-# Kept: Stake Fireside Brent Roberts Dec 27 (+ flyer); Home Storage Center sale (thru Dec 29); Ward Temple Night;
-#   Stake youth activity Jan 2; Multi-Stake Youth Dance Jan 16; Stake Youth Fireside Jan 17; FSY 2027; Temple/FH banner last
+# Preview 2026-12-28 — Sunday 2027-01-03 from Master List (Last Updated 12/28/2026)
+# Fast Sunday (1st Sunday): testimonies only, no intermediate hymn
+# Bishop Mike Wilson presides and conducts (sheet); chorister TBA (sheet TBD); pianist Sis. Laura Zundel
+# Hymns TBD on sheet → TBA; prayers By Invitation
+# Cleaning Team 3 Greve Saturday January 9, 2027 (Clarkston-only; next Clarkston Saturday after Jan 3)
+# Dropped (event before Jan 3): Stake Fireside Brent Roberts Dec 27 (+ flyer); Home Storage Center sale thru Dec 29;
+#   Stake Youth End of Year Activity Jan 2
+# Kept: Giving Tree thank-you (no event date); Ward Temple Night; Multi-Stake Youth Dance Jan 16;
+#   Stake Youth Fireside Jan 17; FSY 2027; Temple/FH banner last
 # ─────────────────────────────────────────────────────────────────────────────────
 
-date: "Sunday, December 27, 2026"
+date: "Sunday, January 3, 2027"
 time: "9:00 AM – 10:00 AM"
 
 officers:
   presiding:  "Bishop Mike Wilson"
-  conducting: "Bro. Tim Morley, Bishopric 2nd Counselor"
+  conducting: "Bishop Mike Wilson"
   chorister:  "TBA"
   pianist:    "Sis. Laura Zundel"
 
 program:
   - role:   "Opening Hymn"
-    hymn_number: 207
-    hymn_title:  "It Came Upon a Midnight Clear"
+    person: "TBA"
 
   - role:   "Invocation"
     person: "By Invitation"
 
-  - role:   "Ward or Stake Business"
-    person: "Bro. Tim Morley, Bishopric 2nd Counselor"
-
   - role:   "Sacrament Hymn"
-    hymn_number: 193
-    hymn_title:  "I Stand All Amazed"
+    person: "TBA"
 
   - role:   "Administration of the Sacrament"
     person: ""
 
-  - role:   "Speaker"
-    person: "Sis. LJ Benson"
-
-  - role:   "Speaker"
-    person: "Sis. Kerry Seibold"
-
-  - role:   "Intermediate Hymn"
-    hymn_number: 206
-    hymn_title:  "Away in a Manger"
-
-  - role:   "Speaker"
-    person: "Sis. Maureen Corless"
+  - role:   "Testimonies"
+    person: ""
 
   - role:   "Closing Hymn"
-    hymn_number: 211
-    hymn_title:  "While Shepherds Watched Their Flocks by Night"
+    person: "TBA"
 
   - role:   "Benediction"
     person: "By Invitation"
 
 building_cleaning:
-  date:   "Saturday, January 2, 2027"
-  leader: "Ruby"
+  date:   "Saturday, January 9, 2027"
+  leader: "Greve"
   families:
-    - "Johnson"
-    - "Tatoris C&J"
-    - "Jorgensen"
-    - "Hooker"
-    - "Allen"
-    - "Allred"
-    - "Bennet"
-    - "Bartkowiak"
+    - "Price"
+    - "Mora"
+    - "Peatross"
+    - "Barrett K&D"
+    - "Villereal"
+    - "Jones"
+    - "Marceau"
+    - "Matsura"
 
 text_announcements:
   - title: "Thank You for Supporting the Giving Tree"
     body: "On behalf of the bishopric and all the families who received gifts through your generosity, we extend our heartfelt gratitude. Many families throughout our ward and community enjoyed a brighter Christmas this year because of you. We were able to help 8 families comprising of 28 individuals. They were deeply grateful and touched by the kindness, generosity, and love you showed. Thank you for so beautifully exemplifying the spirit of Christmas and the love of our Savior. — Clarkston Ward Bishopric"
 
-  - title: "Farmington Hills Stake Fireside with Brent Roberts — Sunday, December 27, 2026, 7:00 PM"
-    body: "Farmington Hills Stake Center, 33900 W 13 Mile Rd, Farmington Hills, MI 48331. Brent Roberts is the Church's Managing Director of Special Projects, overseeing the construction and renovation of temples. All members and friends are invited."
-
-  - image: "images/stake-fireside-brent-roberts-dec27.png"
-    alt: "Farmington Hills Stake Fireside featuring Brent Roberts, Managing Director of Special Projects, December 27th at 7:00 PM, Farmington Hills Stake Center, 33900 W 13 Mile Rd, Farmington Hills, MI 48331. All are welcome!"
-
-  - title: "Farmington Hills Home Storage Center — 50% Off Sale & In-Person Closure (Through Tuesday, December 29, 2026)"
-    body: "The Farmington Hills Home Storage Center, 37634 Enterprise Court, Farmington Hills, MI 48331, is offering 50% off remaining on-site inventory (black, pinto, and white beans, Spaghetti Bites, and Hard Red Wheat) while supplies last. In-person purchases close after Tuesday, December 29, 2026. Hours: Tuesday, December 22 (9 AM–1 PM & 6–8 PM); Saturday, December 26 (10 AM–1 PM); Tuesday, December 29 (9 AM–1 PM & 6–8 PM, last day); or by appointment with Elder Peterson (248-234-1060 / WEL-HSC-FarmHills@DeseretFarmsllc.org). Online orders will continue afterward ($3 shipping) at store.churchofjesuschrist.org/new-category/food-storage/food-storage/5637169327.c"
-    link: "https://store.churchofjesuschrist.org/new-category/food-storage/food-storage/5637169327.c"
-
   - title: "Ward Temple Night"
     body: "Ward Temple Night has been rescheduled to the third Friday of each month (instead of the third Thursday). Come serve together in the house of the Lord."
-
-  - title: "Stake Youth End of Year Activity"
-    body: "Saturday, January 2, 2027, 6–9 p.m. All current youth and those turning 12 in 2027 are invited. Held at the Elite Sportsplex, 2220 Mall Dr. E, Waterford Township."
 
   - title: "Multi-Stake Youth Dance"
     body: "Saturday, January 16, 2027, 6:30–9:30 p.m. Hosted by the Ann Arbor Stake, for youth ages 14 and up."
